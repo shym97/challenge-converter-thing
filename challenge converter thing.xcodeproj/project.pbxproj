@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		AFCE2AD52E8185FB0051A277 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFCE2ABF2E8185FA0051A277 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AFCE2AC62E8185FA0051A277;
+			remoteInfo = "challenge converter thing";
+		};
+		AFCE2ADF2E8185FC0051A277 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFCE2ABF2E8185FA0051A277 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AFCE2AC62E8185FA0051A277;
+			remoteInfo = "challenge converter thing";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AFCE2AC72E8185FA0051A277 /* challenge converter thing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "challenge converter thing.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFCE2AD42E8185FB0051A277 /* challenge converter thingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "challenge converter thingTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFCE2ADE2E8185FC0051A277 /* challenge converter thingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "challenge converter thingUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AFCE2AC92E8185FA0051A277 /* challenge converter thing */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "challenge converter thing";
+			sourceTree = "<group>";
+		};
+		AFCE2AD72E8185FB0051A277 /* challenge converter thingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "challenge converter thingTests";
+			sourceTree = "<group>";
+		};
+		AFCE2AE12E8185FC0051A277 /* challenge converter thingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "challenge converter thingUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AFCE2AC42E8185FA0051A277 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2AD12E8185FB0051A277 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2ADB2E8185FC0051A277 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AFCE2ABE2E8185FA0051A277 = {
+			isa = PBXGroup;
+			children = (
+				AFCE2AC92E8185FA0051A277 /* challenge converter thing */,
+				AFCE2AD72E8185FB0051A277 /* challenge converter thingTests */,
+				AFCE2AE12E8185FC0051A277 /* challenge converter thingUITests */,
+				AFCE2AC82E8185FA0051A277 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AFCE2AC82E8185FA0051A277 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AFCE2AC72E8185FA0051A277 /* challenge converter thing.app */,
+				AFCE2AD42E8185FB0051A277 /* challenge converter thingTests.xctest */,
+				AFCE2ADE2E8185FC0051A277 /* challenge converter thingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AFCE2AC62E8185FA0051A277 /* challenge converter thing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFCE2AE82E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thing" */;
+			buildPhases = (
+				AFCE2AC32E8185FA0051A277 /* Sources */,
+				AFCE2AC42E8185FA0051A277 /* Frameworks */,
+				AFCE2AC52E8185FA0051A277 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AFCE2AC92E8185FA0051A277 /* challenge converter thing */,
+			);
+			name = "challenge converter thing";
+			packageProductDependencies = (
+			);
+			productName = "challenge converter thing";
+			productReference = AFCE2AC72E8185FA0051A277 /* challenge converter thing.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AFCE2AD32E8185FB0051A277 /* challenge converter thingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFCE2AEB2E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thingTests" */;
+			buildPhases = (
+				AFCE2AD02E8185FB0051A277 /* Sources */,
+				AFCE2AD12E8185FB0051A277 /* Frameworks */,
+				AFCE2AD22E8185FB0051A277 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AFCE2AD62E8185FB0051A277 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AFCE2AD72E8185FB0051A277 /* challenge converter thingTests */,
+			);
+			name = "challenge converter thingTests";
+			packageProductDependencies = (
+			);
+			productName = "challenge converter thingTests";
+			productReference = AFCE2AD42E8185FB0051A277 /* challenge converter thingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AFCE2ADD2E8185FC0051A277 /* challenge converter thingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFCE2AEE2E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thingUITests" */;
+			buildPhases = (
+				AFCE2ADA2E8185FC0051A277 /* Sources */,
+				AFCE2ADB2E8185FC0051A277 /* Frameworks */,
+				AFCE2ADC2E8185FC0051A277 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AFCE2AE02E8185FC0051A277 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AFCE2AE12E8185FC0051A277 /* challenge converter thingUITests */,
+			);
+			name = "challenge converter thingUITests";
+			packageProductDependencies = (
+			);
+			productName = "challenge converter thingUITests";
+			productReference = AFCE2ADE2E8185FC0051A277 /* challenge converter thingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AFCE2ABF2E8185FA0051A277 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					AFCE2AC62E8185FA0051A277 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					AFCE2AD32E8185FB0051A277 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AFCE2AC62E8185FA0051A277;
+					};
+					AFCE2ADD2E8185FC0051A277 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AFCE2AC62E8185FA0051A277;
+					};
+				};
+			};
+			buildConfigurationList = AFCE2AC22E8185FA0051A277 /* Build configuration list for PBXProject "challenge converter thing" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AFCE2ABE2E8185FA0051A277;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AFCE2AC82E8185FA0051A277 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AFCE2AC62E8185FA0051A277 /* challenge converter thing */,
+				AFCE2AD32E8185FB0051A277 /* challenge converter thingTests */,
+				AFCE2ADD2E8185FC0051A277 /* challenge converter thingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AFCE2AC52E8185FA0051A277 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2AD22E8185FB0051A277 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2ADC2E8185FC0051A277 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AFCE2AC32E8185FA0051A277 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2AD02E8185FB0051A277 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFCE2ADA2E8185FC0051A277 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AFCE2AD62E8185FB0051A277 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AFCE2AC62E8185FA0051A277 /* challenge converter thing */;
+			targetProxy = AFCE2AD52E8185FB0051A277 /* PBXContainerItemProxy */;
+		};
+		AFCE2AE02E8185FC0051A277 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AFCE2AC62E8185FA0051A277 /* challenge converter thing */;
+			targetProxy = AFCE2ADF2E8185FC0051A277 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AFCE2AE62E8185FC0051A277 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AFCE2AE72E8185FC0051A277 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AFCE2AE92E8185FC0051A277 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thing";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AFCE2AEA2E8185FC0051A277 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thing";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AFCE2AEC2E8185FC0051A277 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/challenge converter thing.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/challenge converter thing";
+			};
+			name = Debug;
+		};
+		AFCE2AED2E8185FC0051A277 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/challenge converter thing.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/challenge converter thing";
+			};
+			name = Release;
+		};
+		AFCE2AEF2E8185FC0051A277 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "challenge converter thing";
+			};
+			name = Debug;
+		};
+		AFCE2AF02E8185FC0051A277 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "k.challenge-converter-thingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "challenge converter thing";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AFCE2AC22E8185FA0051A277 /* Build configuration list for PBXProject "challenge converter thing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFCE2AE62E8185FC0051A277 /* Debug */,
+				AFCE2AE72E8185FC0051A277 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AFCE2AE82E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFCE2AE92E8185FC0051A277 /* Debug */,
+				AFCE2AEA2E8185FC0051A277 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AFCE2AEB2E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFCE2AEC2E8185FC0051A277 /* Debug */,
+				AFCE2AED2E8185FC0051A277 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AFCE2AEE2E8185FC0051A277 /* Build configuration list for PBXNativeTarget "challenge converter thingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFCE2AEF2E8185FC0051A277 /* Debug */,
+				AFCE2AF02E8185FC0051A277 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AFCE2ABF2E8185FA0051A277 /* Project object */;
+}
